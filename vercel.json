@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "regions": ["iad1", "gru1"],
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "(.*pt.*)"
+        }
+      ],
+      "destination": "/pt-BR",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "(.*es.*)"
+        }
+      ],
+      "destination": "/es-ES",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "destination": "/pt-BR",
+      "permanent": false
+    }
+  ]
+}

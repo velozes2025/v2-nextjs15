@@ -1,0 +1,190 @@
+{
+  "common": {
+    "app_name": "QuantRex",
+    "tagline": "Plataforma de análisis unificada para marketing y ventas"
+  },
+  "nav": {
+    "home": "Inicio",
+    "features": "Funcionalidades",
+    "pricing": "Precios",
+    "about": "Acerca",
+    "contact": "Contacto",
+    "login": "Iniciar Sesión",
+    "signup": "Comenzar Gratis",
+    "dashboard": "Panel"
+  },
+  "hero": {
+    "title": "Transforma datos en crecimiento",
+    "subtitle": "Plataforma de análisis unificada para marketing y ventas",
+    "description": "Conecta todas tus fuentes de datos, visualiza KPIs en tiempo real y recibe insights automáticos para tomar decisiones más inteligentes.",
+    "cta_primary": "Comenzar Gratis",
+    "cta_secondary": "Ver Demo",
+    "trusted_by": "Más de 500 empresas confían en QuantRex"
+  },
+  "features": {
+    "title": "Todo lo que necesitas para crecer",
+    "subtitle": "Funcionalidades poderosas para análisis de datos",
+    "integrations": {
+      "title": "Integraciones",
+      "description": "Conecta Google Analytics, Meta Ads, Google Ads y más de 50 plataformas en pocos clics"
+    },
+    "dashboards": {
+      "title": "Dashboards",
+      "description": "Visualiza tus KPIs en tiempo real con gráficos interactivos y personalizables"
+    },
+    "insights": {
+      "title": "Insights IA",
+      "description": "Recibe recomendaciones automáticas basadas en aprendizaje automático para optimizar tus campañas"
+    },
+    "reports": {
+      "title": "Informes",
+      "description": "Genera informes personalizados y programa envíos automáticos para tu equipo"
+    },
+    "multilang": {
+      "title": "Multi-idioma",
+      "description": "Interfaz disponible en Portugués, Inglés y Español"
+    },
+    "analytics": {
+      "title": "Analytics Avanzado",
+      "description": "Monitorea métricas de marketing, ventas e ingresos en un solo lugar"
+    }
+  },
+  "pricing": {
+    "title": "Planes que crecen contigo",
+    "subtitle": "Elige el plan ideal para tu negocio",
+    "monthly": "Mensual",
+    "annually": "Anual",
+    "save": "Ahorra 20%",
+    "starter": {
+      "name": "Starter",
+      "price": "$29",
+      "period": "/mes",
+      "description": "Para pequeñas empresas empezando con analytics",
+      "cta": "Comenzar ahora",
+      "features": [
+        "1 integración",
+        "3 dashboards personalizados",
+        "10 informes por mes",
+        "Soporte vía email",
+        "1 usuario"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "$99",
+      "period": "/mes",
+      "description": "Para equipos que quieren crecer con datos",
+      "cta": "Comenzar prueba gratis",
+      "popular": "Más Popular",
+      "features": [
+        "Integraciones ilimitadas",
+        "Dashboards ilimitados",
+        "Informes ilimitados",
+        "Insights IA incluidos",
+        "Hasta 5 usuarios",
+        "Soporte prioritario",
+        "Acceso API"
+      ]
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "price": "$299",
+      "period": "/mes",
+      "description": "Para grandes empresas con necesidades avanzadas",
+      "cta": "Hablar con ventas",
+      "features": [
+        "Todo del plan Pro",
+        "White label completo",
+        "API dedicada",
+        "Usuarios ilimitados",
+        "Soporte 24/7",
+        "Capacitación personalizada",
+        "SLA garantizado"
+      ]
+    }
+  },
+  "testimonials": {
+    "title": "Empresas que confían en QuantRex",
+    "subtitle": "Mira lo que dicen nuestros clientes"
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Todo lo que necesitas saber"
+  },
+  "cta": {
+    "title": "¿Listo para transformar tus datos?",
+    "subtitle": "Comienza gratis hoy y ve resultados en minutos",
+    "button": "Comenzar Gratis"
+  },
+  "footer": {
+    "product": "Producto",
+    "company": "Empresa",
+    "resources": "Recursos",
+    "legal": "Legal",
+    "copyright": "© 2025 QuantRex. Todos los derechos reservados."
+  },
+  "dashboard": {
+    "sidebar": {
+      "overview": "Resumen",
+      "integrations": "Integraciones",
+      "analytics": "Analytics",
+      "reports": "Informes",
+      "insights": "Insights",
+      "settings": "Configuración"
+    },
+    "overview": {
+      "title": "Resumen",
+      "welcome": "Bienvenido de nuevo",
+      "stats": {
+        "revenue": "Ingresos Totales",
+        "leads": "Leads Generados",
+        "conversion": "Tasa de Conversión",
+        "roi": "ROI"
+      }
+    },
+    "integrations": {
+      "title": "Integraciones",
+      "connect": "Conectar nueva integración",
+      "connected": "Conectadas",
+      "available": "Disponibles"
+    },
+    "settings": {
+      "title": "Configuración",
+      "profile": "Perfil",
+      "company": "Empresa",
+      "billing": "Facturación",
+      "team": "Equipo"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Inicia sesión en tu cuenta",
+      "subtitle": "Bienvenido de nuevo a QuantRex",
+      "email": "Email",
+      "password": "Contraseña",
+      "remember": "Recordarme",
+      "forgot": "¿Olvidaste tu contraseña?",
+      "submit": "Iniciar Sesión",
+      "no_account": "¿No tienes una cuenta?",
+      "signup_link": "Crear cuenta gratis",
+      "or": "o",
+      "google": "Continuar con Google",
+      "github": "Continuar con GitHub"
+    },
+    "signup": {
+      "title": "Crea tu cuenta",
+      "subtitle": "Comienza gratis hoy mismo",
+      "name": "Nombre completo",
+      "email": "Email",
+      "password": "Contraseña",
+      "confirm_password": "Confirmar contraseña",
+      "agree": "Acepto los",
+      "terms": "Términos de Servicio",
+      "and": "y la",
+      "privacy": "Política de Privacidad",
+      "submit": "Crear cuenta",
+      "have_account": "¿Ya tienes una cuenta?",
+      "login_link": "Iniciar sesión"
+    }
+  }
+}
