@@ -1,7 +1,7 @@
 {
   "common": {
     "app_name": "QuantRex",
-    "tagline": "Plataforma de análisis unificada para marketing y ventas"
+    "tagline": "Gestión Ejecutiva Autónoma para la Nueva Era Corporativa"
   },
   "nav": {
     "home": "Inicio",
@@ -14,39 +14,39 @@
     "dashboard": "Panel"
   },
   "hero": {
-    "title": "Transforma datos en crecimiento",
-    "subtitle": "Plataforma de análisis unificada para marketing y ventas",
-    "description": "Conecta todas tus fuentes de datos, visualiza KPIs en tiempo real y recibe insights automáticos para tomar decisiones más inteligentes.",
+    "title": "Gestión Ejecutiva Autónoma para la Nueva Era Corporativa",
+    "subtitle": "Transformando datos en decisiones con precisión sobrehumana",
+    "description": "Plataforma SaaS que conecta tus fuentes de datos de marketing y ventas, creando dashboards inteligentes con insights accionables basados en IA",
     "cta_primary": "Comenzar Gratis",
     "cta_secondary": "Ver Demo",
-    "trusted_by": "Más de 500 empresas confían en QuantRex"
+    "trusted_by": "Confiable para empresas que toman decisiones basadas en datos"
   },
   "features": {
-    "title": "Todo lo que necesitas para crecer",
-    "subtitle": "Funcionalidades poderosas para análisis de datos",
+    "title": "Funcionalidades Poderosas",
+    "subtitle": "Todo lo que necesitas para decisiones basadas en datos",
     "integrations": {
-      "title": "Integraciones",
-      "description": "Conecta Google Analytics, Meta Ads, Google Ads y más de 50 plataformas en pocos clics"
+      "title": "Integraciones Poderosas",
+      "description": "Conecta Google Analytics, Meta Ads, Google Ads, HubSpot, Salesforce y más"
     },
     "dashboards": {
-      "title": "Dashboards",
-      "description": "Visualiza tus KPIs en tiempo real con gráficos interactivos y personalizables"
+      "title": "Dashboards en Tiempo Real",
+      "description": "Visualiza KPIs de marketing y ventas con actualización instantánea"
     },
-    "insights": {
-      "title": "Insights IA",
-      "description": "Recibe recomendaciones automáticas basadas en aprendizaje automático para optimizar tus campañas"
+    "funnel": {
+      "title": "Embudo Completo",
+      "description": "Sigue cada paso: impresiones → clics → leads → ventas"
+    },
+    "ai": {
+      "title": "IA con Precisión Sobrehumana",
+      "description": "Recomendaciones automáticas basadas en machine learning"
     },
     "reports": {
-      "title": "Informes",
-      "description": "Genera informes personalizados y programa envíos automáticos para tu equipo"
+      "title": "Informes Bajo Demanda",
+      "description": "Genera informes ejecutivos para tu equipo en segundos"
     },
-    "multilang": {
-      "title": "Multi-idioma",
-      "description": "Interfaz disponible en Portugués, Inglés y Español"
-    },
-    "analytics": {
-      "title": "Analytics Avanzado",
-      "description": "Monitorea métricas de marketing, ventas e ingresos en un solo lugar"
+    "autonomous": {
+      "title": "Decisiones Basadas en Datos",
+      "description": "Elimina suposiciones, toma decisiones con confianza absoluta"
     }
   },
   "pricing": {
@@ -98,7 +98,7 @@
         "API dedicada",
         "Usuarios ilimitados",
         "Soporte 24/7",
-        "Capacitación personalizada",
+        "Onboarding dedicado",
         "SLA garantizado"
       ]
     }
@@ -112,8 +112,8 @@
     "subtitle": "Todo lo que necesitas saber"
   },
   "cta": {
-    "title": "¿Listo para transformar tus datos?",
-    "subtitle": "Comienza gratis hoy y ve resultados en minutos",
+    "title": "¿Listo para decisiones con precisión sobrehumana?",
+    "subtitle": "Comienza gratis hoy y elimina suposiciones de tu negocio",
     "button": "Comenzar Gratis"
   },
   "footer": {
@@ -121,7 +121,7 @@
     "company": "Empresa",
     "resources": "Recursos",
     "legal": "Legal",
-    "copyright": "© 2025 QuantRex. Todos los derechos reservados."
+    "copyright": "© 2025 QuantRex LLC. Todos los derechos reservados."
   },
   "dashboard": {
     "sidebar": {

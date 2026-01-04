@@ -1,7 +1,7 @@
 {
   "common": {
     "app_name": "QuantRex",
-    "tagline": "Plataforma de análise unificada para marketing e vendas"
+    "tagline": "Gestão Executiva Autônoma para a Nova Era Corporativa"
   },
   "nav": {
     "home": "Início",
@@ -14,39 +14,39 @@
     "dashboard": "Dashboard"
   },
   "hero": {
-    "title": "Transforme dados em crescimento",
-    "subtitle": "Plataforma de análise unificada para marketing e vendas",
-    "description": "Conecte todas as suas fontes de dados, visualize KPIs em tempo real e receba insights automáticos para tomar decisões mais inteligentes.",
+    "title": "Gestão Executiva Autônoma para a Nova Era Corporativa",
+    "subtitle": "Transformando dados em decisões com precisão sobre-humana",
+    "description": "Plataforma SaaS que conecta suas fontes de dados de marketing e vendas, criando dashboards inteligentes com insights acionáveis baseados em IA",
     "cta_primary": "Começar Grátis",
     "cta_secondary": "Ver Demo",
-    "trusted_by": "Mais de 500 empresas confiam no QuantRex"
+    "trusted_by": "Confiável para empresas que tomam decisões baseadas em dados"
   },
   "features": {
-    "title": "Tudo que você precisa para crescer",
-    "subtitle": "Funcionalidades poderosas para análise de dados",
+    "title": "Funcionalidades Poderosas",
+    "subtitle": "Tudo que você precisa para decisões baseadas em dados",
     "integrations": {
-      "title": "Integrações",
-      "description": "Conecte Google Analytics, Meta Ads, Google Ads e mais de 50 plataformas em poucos cliques"
+      "title": "Integrações Poderosas",
+      "description": "Conecte Google Analytics, Meta Ads, Google Ads, HubSpot, Salesforce e mais"
     },
     "dashboards": {
-      "title": "Dashboards",
-      "description": "Visualize seus KPIs em tempo real com gráficos interativos e personalizáveis"
+      "title": "Dashboards em Tempo Real",
+      "description": "Visualize KPIs de marketing e vendas com atualização instantânea"
     },
-    "insights": {
-      "title": "Insights AI",
-      "description": "Receba recomendações automáticas baseadas em machine learning para otimizar suas campanhas"
+    "funnel": {
+      "title": "Funil Completo",
+      "description": "Acompanhe cada etapa: impressões → cliques → leads → vendas"
+    },
+    "ai": {
+      "title": "IA com Precisão Sobre-Humana",
+      "description": "Recomendações automáticas baseadas em machine learning"
     },
     "reports": {
-      "title": "Relatórios",
-      "description": "Gere relatórios personalizados e agende envios automáticos para sua equipe"
+      "title": "Relatórios Sob Demanda",
+      "description": "Gere relatórios executivos para sua equipe em segundos"
     },
-    "multilang": {
-      "title": "Multi-idioma",
-      "description": "Interface disponível em Português, Inglês e Espanhol"
-    },
-    "analytics": {
-      "title": "Analytics Avançado",
-      "description": "Acompanhe métricas de marketing, vendas e receita em um único lugar"
+    "autonomous": {
+      "title": "Decisões Baseadas em Dados",
+      "description": "Elimine suposições, tome decisões com confiança absoluta"
     }
   },
   "pricing": {
@@ -80,7 +80,7 @@
         "Integrações ilimitadas",
         "Dashboards ilimitados",
         "Relatórios ilimitados",
-        "Insights AI inclusos",
+        "Insights IA inclusos",
         "Até 5 usuários",
         "Suporte prioritário",
         "API access"
@@ -98,7 +98,7 @@
         "API dedicada",
         "Usuários ilimitados",
         "Suporte 24/7",
-        "Treinamento personalizado",
+        "Onboarding dedicado",
         "SLA garantido"
       ]
     }
@@ -112,8 +112,8 @@
     "subtitle": "Tudo que você precisa saber"
   },
   "cta": {
-    "title": "Pronto para transformar seus dados?",
-    "subtitle": "Comece grátis hoje e veja resultados em minutos",
+    "title": "Pronto para decisões com precisão sobre-humana?",
+    "subtitle": "Comece grátis hoje e elimine suposições do seu negócio",
     "button": "Começar Grátis"
   },
   "footer": {
@@ -121,7 +121,7 @@
     "company": "Empresa",
     "resources": "Recursos",
     "legal": "Legal",
-    "copyright": "© 2025 QuantRex. Todos os direitos reservados."
+    "copyright": "© 2025 QuantRex LLC. Todos os direitos reservados."
   },
   "dashboard": {
     "sidebar": {

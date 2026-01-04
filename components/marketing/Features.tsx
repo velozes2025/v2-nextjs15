@@ -14,10 +14,10 @@ import {
 const iconMap = {
   integrations: Plug,
   dashboards: BarChart3,
-  insights: Sparkles,
+  funnel: TrendingUp,
+  ai: Sparkles,
   reports: FileText,
-  multilang: Globe,
-  analytics: TrendingUp,
+  autonomous: Globe,
 };
 
 export function Features() {
@@ -25,10 +25,10 @@ export function Features() {
   const features = [
     'integrations',
     'dashboards',
-    'insights',
+    'funnel',
+    'ai',
     'reports',
-    'multilang',
-    'analytics',
+    'autonomous',
   ] as const;
 
   return (

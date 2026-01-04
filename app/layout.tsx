@@ -5,8 +5,8 @@ import './globals.css';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'QuantRex - Transforme dados em crescimento',
-  description: 'Plataforma de análise unificada para marketing e vendas',
+  title: 'QuantRex - Gestão Executiva Autônoma',
+  description: 'Transformando dados em decisões com precisão sobre-humana. Plataforma SaaS de análise para marketing e vendas.',
 };
 
 export default function RootLayout({
@@ -14,5 +14,11 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return children;
+  return (
+    <html lang="pt-BR" suppressHydrationWarning>
+      <body className={inter.className}>
+        {children}
+      </body>
+    </html>
+  );
 }

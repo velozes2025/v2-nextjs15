@@ -1,7 +1,7 @@
 {
   "common": {
     "app_name": "QuantRex",
-    "tagline": "Unified analytics platform for marketing and sales"
+    "tagline": "Autonomous Executive Management for the Corporate New Era"
   },
   "nav": {
     "home": "Home",
@@ -14,39 +14,39 @@
     "dashboard": "Dashboard"
   },
   "hero": {
-    "title": "Transform data into growth",
-    "subtitle": "Unified analytics platform for marketing and sales",
-    "description": "Connect all your data sources, visualize KPIs in real-time and receive automated insights to make smarter decisions.",
+    "title": "Autonomous Executive Management for the Corporate New Era",
+    "subtitle": "Transforming data into decisions with superhuman precision",
+    "description": "SaaS platform that connects your marketing and sales data sources, creating intelligent dashboards with AI-powered actionable insights",
     "cta_primary": "Get Started Free",
     "cta_secondary": "View Demo",
-    "trusted_by": "Trusted by over 500 companies"
+    "trusted_by": "Trusted by companies that make data-driven decisions"
   },
   "features": {
-    "title": "Everything you need to grow",
-    "subtitle": "Powerful features for data analysis",
+    "title": "Powerful Features",
+    "subtitle": "Everything you need for data-driven decisions",
     "integrations": {
-      "title": "Integrations",
-      "description": "Connect Google Analytics, Meta Ads, Google Ads and 50+ platforms in just a few clicks"
+      "title": "Powerful Integrations",
+      "description": "Connect Google Analytics, Meta Ads, Google Ads, HubSpot, Salesforce and more"
     },
     "dashboards": {
-      "title": "Dashboards",
-      "description": "Visualize your KPIs in real-time with interactive and customizable charts"
+      "title": "Real-Time Dashboards",
+      "description": "Visualize marketing and sales KPIs with instant updates"
     },
-    "insights": {
-      "title": "AI Insights",
-      "description": "Receive automated recommendations powered by machine learning to optimize your campaigns"
+    "funnel": {
+      "title": "Complete Funnel",
+      "description": "Track every step: impressions → clicks → leads → sales"
+    },
+    "ai": {
+      "title": "AI with Superhuman Precision",
+      "description": "Automatic recommendations based on machine learning"
     },
     "reports": {
-      "title": "Reports",
-      "description": "Generate custom reports and schedule automatic delivery to your team"
+      "title": "On-Demand Reports",
+      "description": "Generate executive reports for your team in seconds"
     },
-    "multilang": {
-      "title": "Multi-language",
-      "description": "Interface available in Portuguese, English and Spanish"
-    },
-    "analytics": {
-      "title": "Advanced Analytics",
-      "description": "Track marketing, sales and revenue metrics all in one place"
+    "autonomous": {
+      "title": "Data-Driven Decisions",
+      "description": "Eliminate guesswork, make decisions with absolute confidence"
     }
   },
   "pricing": {
@@ -98,7 +98,7 @@
         "Dedicated API",
         "Unlimited users",
         "24/7 support",
-        "Custom training",
+        "Dedicated onboarding",
         "Guaranteed SLA"
       ]
     }
@@ -112,8 +112,8 @@
     "subtitle": "Everything you need to know"
   },
   "cta": {
-    "title": "Ready to transform your data?",
-    "subtitle": "Start free today and see results in minutes",
+    "title": "Ready for decisions with superhuman precision?",
+    "subtitle": "Start free today and eliminate guesswork from your business",
     "button": "Get Started Free"
   },
   "footer": {
@@ -121,7 +121,7 @@
     "company": "Company",
     "resources": "Resources",
     "legal": "Legal",
-    "copyright": "© 2025 QuantRex. All rights reserved."
+    "copyright": "© 2025 QuantRex LLC. All rights reserved."
   },
   "dashboard": {
     "sidebar": {
